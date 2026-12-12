@@ -1,0 +1,215 @@
+================================================================================
+ONESTATE RP — OFFICIAL SERVER RULES, GREEN ZONES & MEDICS RULES
+================================================================================
+
+1. GENERAL TERMS & PLAYER HELP
+- 1.1: ONESTATE ("ONESTATE project") is a roleplay project set in an American state.
+- 1.1.1: Roleplay (RP) requires character actions/interactions to align with game world logic and character personality. Characters must act and behave as real people would.
+  * Non-Roleplay (NRP): Character behavior or situations violating world logic and RP interaction rules.
+  * Out of Character (OOC): Behavior or interaction outside the logic of the game world.
+- 1.2: Upon registration (creating an ACCOUNT), each PLAYER acknowledges and agrees to comply with all Rules.
+- 1.3: Rules apply to all PLAYERS regardless of in-game status.
+- 1.4: All interactions must be based on mutual respect and proper conduct toward other PLAYERS.
+- 1.5: ADMINISTRATION may amend or change Rules at any time.
+- 1.6: Amendments/changes are notified via official ONESTATE social media networks and groups.
+- 1.7: Main goal is to maintain a comfortable and enjoyable gaming experience for every PLAYER.
+- 1.8: Use /help in-game chat for assistance from a server administrator.
+- 1.9: If stuck in game objects, use /respawn in-game chat; this kills the character and respawns them at the Hospital.
+- 1.10: Use /n in-game chat for messages not related to the roleplaying process (NRP chat).
+- 1.11: NRP chat is governed by these Rules and requires mutual respect and proper conduct.
+- 1.12: Canceling more than 5 property rentals within 30 days blocks the cancellation feature for the next 30 days.
+
+2. PENALTIES & PUNISHMENTS
+- 2.1: ADMINISTRATION actions are determined by current ONESTATE rules.
+- 2.2: Non-compliance results in punishment corresponding to the violation.
+- 2.3: ADMINISTRATORS indicate the violated rule using a special abbreviation (e.g., RP1, CHAT4).
+
+3. NICKNAME RULES
+- 3.1 (NAME1 – Use of a NRP Nickname): Character name does not comply with ONESTATE RP standards.
+  * Punishment: Forced nickname change; player must choose an RP-compliant nickname or ADMINISTRATION assigns one.
+- 3.2 (NAME2 – Use of an Offensive NRP Nickname): Offensive/obscene words or words tied to indecent actions or prohibited topics in any language.
+  * Punishment: Forced nickname change; new nickname is assigned by ADMINISTRATION.
+
+4. ACCOUNT RULES
+- 4.1: User account created by PLAYER to access ONESTATE is an ACCOUNT.
+- 4.2: Affiliated accounts belong to a single PLAYER linked by characteristics (same device, same IP address, etc.).
+- 4.3: ACCOUNTS registered on ONESTATE servers are intellectual property of CHILLBASE LTD (the COMPANY).
+- 4.4: COMPANY retains exclusive rights to all ACCOUNTS created on ONESTATE servers.
+- 4.5: ADMINISTRATION and COMPANY employees will NEVER ask for personal data (logins, passwords, ACCOUNT info, payment details) or ask you to follow third-party links. BEWARE OF SCAMMERS!
+- 4.6: ADMINISTRATION is not responsible for the safety of game assets. Do not share ACCOUNT data with anyone.
+- 4.7: ADMINISTRATION does not restore game assets if an ACCOUNT is hacked or transferred to third parties.
+- 4.8 (AC1 – Selling and/or Attempting to Sell an ACCOUNT): On third-party sites or ONESTATE servers.
+  * Punishment: Permanent ban of all affiliated ACCOUNTS.
+- 4.9 (AC2 – Transferring and/or Attempting to Transfer an ACCOUNT): On third-party sites or ONESTATE servers.
+  * Punishment: Permanent ban of the transferred ACCOUNT.
+- 4.10 (AC3 – Creating More than 3 ACCOUNTS): Single PLAYER creating > 3 ACCOUNTS.
+  * Punishment: Permanent ban of the 4th and all subsequent affiliated ACCOUNTS.
+- 4.11 (AC4 – ACCOUNT Hacking): Hacking or unauthorized access to another PLAYER'S ACCOUNT.
+  * Punishment: Permanent ban of violator's affiliated ACCOUNTS; lock on hacked ACCOUNT with email notification to owner and password reset.
+- 4.12 (AC5 – Real World Trading): Selling/buying or attempting to sell/buy in-game property or virtual currency for real money.
+  * Punishment: Permanent ban of all affiliated ACCOUNTS of violators.
+
+5. ROLEPLAY RULES
+- 5.1 (RP1 – Deathmatch): Damaging or killing another PLAYER's character without an RP reason.
+  * Punishment: 20 minutes in Jail.
+- 5.2 (RP2 – DeathMatch Auto): Damaging or destroying another PLAYER's vehicle without an RP reason.
+  * Punishment: 20 minutes in Jail or 20 minutes of Attack Ban.
+- 5.3 (RP3 – NRP Power): Clearly exceeding physical capabilities of a character.
+  * Punishment: 10 minutes in Jail.
+- 5.4 (RP4 – Creating NRP Situations): Violating RP logic and creating situations impossible in real life using game conventions.
+  * Punishment: 15 minutes in Jail.
+- 5.5 (RP5 – Metagaming): Using real-world information the in-game character could not possess.
+  * Punishment: Full voice mute and mute in LOCAL chat for 30 minutes, or up to 60 minutes in Jail.
+- 5.6 (RP6 – RP rejection): Deviating from RP process for personal advantage, including entering a Green Zone during an armed pursuit to avoid damage.
+  * Punishment: 30 to 60 minutes in Jail.
+- 5.7 (RP7 – RP disbalance): Unequal RP in one's own favor using /do, /me, or /try commands.
+  * Punishment: 20 minutes in Jail.
+- 5.8 (RP8 – AFK): Lack of game activity for more than 5 minutes.
+  * Punishment: Disconnection from the server.
+- 5.9 (RP9 – DriveBy): Intentionally damaging or killing another PLAYER with any vehicle.
+  * Punishment: 60 minutes in Jail.
+- 5.9.1 (RP9.1 – Mass DriveBy): Intentionally damaging or killing 5 or more PLAYERS with a vehicle.
+  * Punishment: 12-hour ACCOUNT ban.
+- 5.10 (RP10 – Repeat Kill): Repeatedly killing a PLAYER or pursuing them after respawn; also includes returning to place of death within 15 minutes or before the end of the RP situation in which the character died (does not apply if killed in an NRP situation).
+  * Punishment: 90 minutes in Jail.
+- 5.11 (RP11 – Violations in Green Zones): Criminal activity in Green Zones or near borders (e.g., Hospital, Vehicle Market); waiting for players to exit a Green Zone to kill them; criminal activity including shootouts in job zones.
+  * Punishment: 30 to 60 minutes in Jail or 60 minutes of Attack Ban.
+- 5.12 (RP12 – NRP Kidnapping): Kidnapping where kidnapped characters exceed 50% of total kidnappers is unrealistic; kidnapping attempts involving > 5 characters at once are also unrealistic.
+  * Punishment: 30 minutes in Jail.
+- 5.13 (RP13 – NRP Faction Actions): Violating RP conduct within a faction, including unwarranted release of players from jail.
+  * Punishment: Dismissal from faction and/or 30 minutes in Jail up to 3-day ACCOUNT ban.
+- 5.14 (RP14 – Sexual Harassment): Any sexual action (including simulation, explicit dialogue/actions, excessive sexual verbal detail in descriptions), ethnic and/or LGBTQIA+ slurs, or stalking other PLAYERS. Prior consent of all participants is required for sexual actions, and even with consent they must NOT happen in public or frequently visited areas (jail, hospital, job zones, parking lots, etc.).
+  * Punishment: Full voice mute and LOCAL chat mute for 60 minutes, or ACCOUNT ban from 24 hours to 30 days.
+- 5.15 (RP15 – Provocation of Faction Members): Intentionally provoking faction members for entertainment or to disrupt faction operations.
+  * Punishment: 30 minutes in Jail.
+- 5.16 (RP16 – Criminal Acts Against Emergency Personnel): Criminal acts committed against emergency medical personnel.
+  * Punishment: From 90 minutes in Jail to 12-hour ACCOUNT ban.
+
+6. CHAT AND COMMUNICATION RULES
+- 6.1 (CHAT1 – Insulting a PLAYER): Insult directed at another PLAYER without a valid RP reason.
+  * Punishment: 24-hour ACCOUNT ban.
+- 6.2 (CHAT2 – Insulting a PLAYER's Relatives): Insulting or negatively mentioning another PLAYER's relatives, including in a veiled manner.
+  * Punishment: 240-minute full voice mute and mute in ALL chat channels, or up to 3-day ACCOUNT ban.
+- 6.3 (CHAT3 – Insults Based on Religion, Politics, Race, Nationality, Gender or Sex): Negative insults/mentions of nationality, race, religion, gender, or sex, or sensitive social/political statements that may cause conflict, including in a veiled manner.
+  * Punishment: 240-minute full voice mute and mute in ALL chat channels, or 3-day ACCOUNT ban.
+- 6.4 (CHAT4 – Insulting the ADMINISTRATION): Insults or obscene language toward any ADMINISTRATION representative, including in a veiled manner.
+  * Punishment: 240-minute full voice mute and mute in ALL chat channels, or 7-day ACCOUNT ban.
+- 6.5 (CHAT5 – Spam and Flood): Spamming or flooding in any chat (macros, duplicate/meaningless messages, etc.).
+  * Punishment: 10-minute mute in ALL chat channels.
+- 6.6 (CHAT6 – Abuse of Report/Help system): Multiple reports/help requests about the same issue, flooding report system, or abusive use of feedback channels, including repeating requests after administrative guidance.
+  * Punishment: Mute in ALL chat channels from 10 to 30 minutes.
+- 6.7 (CHAT7 – Unauthorized Advertising): Unauthorized advertising of third-party resources thematically related to ONESTATE.
+  * Punishment: 10-day ACCOUNT ban.
+- 6.8 (CHAT8 – Music in Voice Chat): Cluttering voice chat with music or extraneous sounds.
+  * Punishment: 60-minute voice mute.
+- 6.9 (CHAT9 – Impersonating ADMINISTRATION or COMPANY Personnel): Impersonating ADMINISTRATION or COMPANY staff for personal gain, toxicity, misleading players, misinformation, or defamation.
+  * Punishment: Permanent ban of all affiliated ACCOUNTS.
+- 6.10 (CHAT10 – Deceiving PLAYERS): Deceiving ONESTATE PLAYERS in any form.
+  * Punishment: Permanent ban of all affiliated ACCOUNTS.
+- 6.11 (CHAT11 – Deceiving the ADMINISTRATION): Deceiving any ADMINISTRATION representative in any form.
+  * Punishment: Permanent ban of all affiliated ACCOUNTS.
+- 6.12 (CHAT12 – Defamation): Unconstructive criticism of the project/COMPANY or slander to undermine reputation.
+  * Punishment: Ban of all affiliated ACCOUNTS for up to 30 days.
+- 6.13 (CHAT13 – Real-Life Threats): Threats to players' life/health in real life, transferring in-game conflicts to real life, or arranging real-life meetings to settle in-game disputes.
+  * Punishment: 10-day ACCOUNT ban.
+- 6.14 (CHAT14 – Provoking for Rule Violations): Intentionally misleading/influencing a PLAYER to violate a rule and get punished.
+  * Punishment: 12-hour ban of provocateur's ACCOUNT.
+- 6.15 (CHAT15 – Toxic Behavior): Toxic or negative behavior causing moral discomfort to PLAYERS, especially toward other PLAYERS or ADMINISTRATION.
+  * Punishment: ACCOUNT ban for 1 to 3 days.
+- 6.16 (CHAT16 – Using of Unofficial Language): Game conversations must use the server's regional language (exception: small group of 5 or fewer players not interfering with others' RP).
+  * Punishment: Full voice mute and mute in ALL chat channels from 10 to 60 minutes, or up to 12-hour ACCOUNT ban (based on repeat violations).
+- 6.17 (CHAT17 – Disclosure of Personal Information): Disclosing personal data/relatives/personal lives of PLAYERS or encouraging finding/disclosing data about PLAYERS or ADMINISTRATION.
+  * Punishment: Permanent ban of all affiliated ACCOUNTS.
+- 6.18 (TCHAT1 – Spam and Flooding in Trade Chat): Non-trade messages in Trade Chat, or repeating one's own trade messages (even with minor text modifications that do not change content).
+  * Punishment: Mute in TRADE and RECRUITING chat channels from 10 to 60 minutes.
+- 6.19 (TCHAT2 – Misleading Information): Posting messages in Trade Chat about non-existent items to mislead players.
+  * Punishment: 10-minute mute in TRADE and RECRUITING chat channels.
+- Note on Trade Chat & Leadership: All other ONESTATE rules also apply to Trade Chat. LEAD ADMINISTRATOR and COMMUNITY MANAGER may issue punishments at their discretion based on severity.
+
+7. SEVERE VIOLATIONS
+- 7.1 (ABUSE1 – Game Mode Abuse): Using bugs/vulnerabilities/features for advantage or disruption (e.g., shooting through walls, leaving during RP scenes, using Get Out of Jail cards on admin punishments).
+  * Punishment: From 1 to 30 days account ban.
+- 7.2 (ABUSE2 – AFK Abuse): Using bugs/vulnerabilities or third-party programs (clickers, macros) to avoid AFK disconnect.
+  * Punishment: 3-day ACCOUNT ban.
+- 7.3 (ABUSE3 – Systematic Rule Violation): Repeated rule violations (> 5 violations).
+  * Punishment: ACCOUNT ban for 3 to 30 days.
+- 7.3.1 (ABUSE3.1 – Malicious Rule Violation): Repeated systematic violations without remorse/correction. After multiple ABUSE3 punishments, COMMUNITY MANAGER may permanently ban the PLAYER.
+  * Punishment: Permanent ban of all affiliated ACCOUNTS.
+- 7.4 (ABUSE4 – Interruption of Large-scale RP): Disrupting/obstructing large-scale activities, killing players at checkpoints, or interfering during waiting periods before activity begins.
+  * Punishment: ACCOUNT ban for 24 hours.
+- 7.5 (ABUSE5 – Gameplay or RP Obstruction): Obstructing gameplay (e.g., blocking job markers, building entrances/exits).
+  * Punishment: 10 to 60 minutes in Jail.
+- 7.6 (ALERT1 – Ban Bypass/Evasion): Attempting to bypass punishments.
+  * Punishment: Ban of all affiliated ACCOUNTS for 14 days to permanent.
+- 7.7 (ALERT2 – Damage to ONESTATE Project Servers): Harming currency economy, server stability, or the ONESTATE project.
+  * Punishment: Permanent ban of all affiliated ACCOUNTS.
+- 7.8 (ALERT3 – Using Third-Party Software / Cheats): Modifying project files or using programs to alter data/values for advantage or damage.
+  * Punishment: Permanent ban of all affiliated ACCOUNTS.
+- 7.9 (ALERT4 – Damage to In-Server Economy): Transferring currency/items exceeding established server limits.
+  * Punishment: Full confiscation of transferred amount without reimbursement; if unavailable or significant economy damage, ACCOUNT ban from 30 days to permanent.
+- 7.10 (ALERT5 – Defamation on External Platforms): Undermining reputation of ONESTATE or its PLAYERS/ADMINISTRATORS/COMPANY employees on external platforms (including official ONESTATE Discord servers and other projects).
+  * Punishment: Permanent ban of all affiliated ACCOUNTS.
+- 7.11 (ALERT6 – Promotion of Third-Party Projects): Promoting/advertising/mentioning other games, products, projects, or external services without COMMUNITY MANAGER authorization.
+  * Punishment: Ban of all affiliated ACCOUNTS for 14 days to permanent.
+- 7.12 (ALERT7 – Lead Administration Decision): LEAD ADMINISTRATOR and COMMUNITY MANAGER may issue punishments for violations not listed.
+
+8. MEDIA CREATORS HARASSMENT
+- 8.1 (MEDIA1 – Stalking): Stream sniping or stalking a media personality during a live broadcast, or interfering with/creating obstacles during active filming or live broadcasting.
+  * Punishment: ACCOUNT ban for 1 to 24 hours.
+
+9. GANG RULES
+- 9.1 (CLAN1 – Gangs' Names, Descriptions, and Ranks): Must not violate ONESTATE rules or contain insults/words forbidden on streaming platforms including Twitch.
+  * Punishment: Forced change of gang name or description.
+- 9.2 (CLAN2 – Blocking Ganghouse Entry/Exit Markers): Obstacles to ganghouse entry/exit markers.
+  * Punishment: 30 minutes in Jail.
+- 9.2.1 (CLAN2.1 – Blocking Ganghouse Entry/Exit Markers with Vehicles): Blocking access with vehicles.
+  * Punishment: 60 minutes in Jail.
+- 9.2.2 (CLAN2.2 – Killing at a Ganghouse Marker): Murder at ganghouse entry/exit marker or shooting from marker area.
+  * Punishment: 40 minutes in Jail or 40 minutes of Attack Ban.
+- 9.3 (CLAN3 – Gang Chat Rules): Violating general or CHAT rules in gang chat.
+  * Punishment: Mute of text and voice chat for the violated rule's duration.
+- 9.4 (CLAN4 – Teaming with Other Gangs during Activities): Teaming with other gangs during large-scale/global activities.
+  * Punishment: 30 minutes in Jail.
+- 9.5 (CLAN5 – Use of the Gang Tazer): Using Gang Tazer > 2 times on another PLAYER in a single RP situation without an RP reason.
+  * Punishment: 30 minutes in Jail or 30 minutes of Attack Ban.
+- 9.5.1 (CLAN5.1 – Use of the Gang Tazer on Faction Members): Using Gang Tazer on any faction member (including to pull from a service vehicle) without a valid RP reason (full RP scenario with participation and consent of that faction member).
+  * Punishment: 90 minutes in Jail or 90 minutes of Attack Ban.
+- 9.5.2 (CLAN5.2 – Use of the Gang Tazer on a PLAYER in a Service Vehicle): Using Gang Tazer on any PLAYER in a service vehicle to pull them out.
+  * Punishment: 90 minutes in Jail or 30 minutes of Attack Ban.
+- 9.6 (CLAN6 – Gang Recruitment in Green Zones): Recruiting PLAYERS into gangs in Green Zones.
+  * Punishment: 60-minute mute of voice and text chat.
+- 9.7 (CLAN10 – Abuse and Dishonest Acquisition of Gang Currency): Using critical abuses/bugs for dishonest gang currency acquisition.
+  * Punishment: Confiscation of dishonestly acquired property or complete gang deletion without refund of creation/development funds.
+
+10. GREEN ZONE RULES
+Protected areas:
+- Hospital
+- Vehicle Market
+- All designated work zones are also Green Zones.
+No shooting or criminal activity is permitted in these areas under any circumstances (per map boundaries).
+1. Vehicle Deathmatch (VDM) strictly forbidden -> RP9 & RP11: 90 minutes jail.
+2. No loitering at Hospital; must comply immediately when asked to leave -> RP11: 30 minutes jail.
+3. Microphone spamming prohibited -> CHAT8: 60 minutes mute.
+4. Horn abuse not allowed -> RP4: 15 minutes jail.
+5. Vehicle ramming forbidden -> RP2 & RP11: 50 minutes jail.
+6. Excessive speeding around HP area -> RP4 & RP6: 45 minutes jail.
+7. Shooting in or around Green Zones strictly prohibited -> RP1 / RP4 / RP6 / RP11: up to 95 minutes jail.
+8. Arrests in HP and Vehicle Market Green Zones must be respected; refusal to cooperate -> RP4 & RP6: 45 minutes jail.
+
+11. MEDICS FACTION RULES (MEDICS ALLIANCE)
+- 10.1 (MD1 – Refusal to Provide Medical Assistance): Refusing medical aid (including CPR) or giving meds without justified RP reason when there is no threat to medic's life (including when armed players are present). -> 1 reprimand from faction leadership.
+- 10.2 (MD2 – Providing Medical Aid During Dangerous Situations): Selling meds or resuscitating players in situations threatening medic and PLAYER life/health (active shootout, turf war, escalating conflict, etc.). -> 1 warning from faction leadership.
+- 10.3 (MD3 – Compliance with Project Rules): Must comply with all established project rules. -> From 1 warning to 1 reprimand from faction leadership.
+- 10.4 (MD4 – Improper RP Behavior): Failing RP rules during medical aid or colleague communication. -> 1 warning from faction leadership.
+- 10.4.1 (MD4.1 – Disrespectful Behavior): Toward any PLAYER. -> 1 reprimand or dismissal at faction leadership discretion.
+- 10.4.2 (MD4.2 – Non-Compliance with Orders): Failing leadership orders or chain of command. -> 1 reprimand from faction leadership.
+- 10.4.3 (MD4.3 – Assault on Civilians): Assaulting civilians with tazer, weapon, or fists without RP reason. -> Dismissal from faction.
+- 10.5 (MD5 – Use of Weapons): Strictly forbidden from using any weapons. -> Dismissal from faction.
+- 10.6 (MD6 – Criminal Activity): Associating with gangs, committing major crimes (theft, vandalism, murder), or joining non-medic activities. -> Dismissal from faction.
+- 10.7 (MD7 – Use of Service Vehicles for Personal Purposes): Using official medical transport for personal travel when off duty (including civilian jobs). -> 1 warning from faction leadership.
+- 10.7.1 (MD7.1 – Use of Personal Vehicles): Using personal vehicles instead of service vehicles for faction duties. -> 1 warning from faction leadership.
+- 10.8 (MD8 – Unauthorized Issuance of Recovery Notes): Issuing medical certificates outside a hospital or for monetary compensation. -> 1 warning from faction leadership.
+
+Definitions:
+- Warning: Verbal discussion initiated by faction leadership regarding the misdemeanor.
+- Reprimand: Recorded in employee personnel file; 3 reprimands = automatic dismissal.
