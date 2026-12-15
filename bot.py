@@ -44,7 +44,7 @@ async def on_message(message: discord.Message):
     if message.channel.id != ALLOWED_CHANNEL_ID and (
     not FRIEND_CHANNEL_ID or str(message.channel.id) != FRIEND_CHANNEL_ID
     ):
-    return
+        return
 
     user_question = message.content.replace(f"<@{bot.user.id}>", "").replace(f"<@!{bot.user.id}>", "").strip()
     if not user_question:
