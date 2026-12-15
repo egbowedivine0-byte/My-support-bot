@@ -9,7 +9,7 @@ load_dotenv()
 DISCORD_TOKEN = os.getenv("DISCORD_TOKEN", "").strip()
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "").strip()
 ALLOWED_CHANNEL_ID = int(os.getenv("ALLOWED_CHANNEL_ID", "1581319066621190207").strip())
-
+FRIEND_CHANNEL_ID = os.getenv("FRIEND_CHANNEL_ID", "").strip()
 with open("rules.txt", "r", encoding="utf-8") as f:
     SERVER_RULES = f.read()
 
@@ -41,9 +41,10 @@ async def on_message(message: discord.Message):
     if message.author.bot:
         return
 
-    if ALLOWED_CHANNEL_ID and message.channel.id != ALLOWED_CHANNEL_ID:
-        if bot.user not in message.mentions:
-            return
+    if message.channel.id != ALLOWED_CHANNEL_ID and (
+    not FRIEND_CHANNEL_ID or str(message.channel.id) != FRIEND_CHANNEL_ID
+    ):
+    return
 
     user_question = message.content.replace(f"<@{bot.user.id}>", "").replace(f"<@!{bot.user.id}>", "").strip()
     if not user_question:
